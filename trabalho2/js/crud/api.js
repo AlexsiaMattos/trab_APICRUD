@@ -48,7 +48,6 @@ export function listar() {
     return requisitar(`${BASE}?select=*&order=${CHAVE_PRIMARIA}.asc`);
 }
 
-// READ - um registro
 export async function buscar(id) {
     const registros = await requisitar(`${BASE}?select=*&${filtroPorId(id)}`);
     return registros[0] || null;
