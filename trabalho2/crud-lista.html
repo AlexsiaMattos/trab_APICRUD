@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD - Consulta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/componentes-globais.js"></script>
+</head>
+<body>
+
+    <site-header>
+        <h1 slot="titulo">Interação Web - Trabalhos</h1>
+        <p slot="subtitulo">Trabalho 3: CRUD com Supabase</p>
+    </site-header>
+
+    <site-nav></site-nav>
+
+    <main class="crud-container">
+        <section>
+            <h2>Registros cadastrados</h2>
+
+            <div class="crud-barra">
+                <div class="campo-busca">
+                    <label for="filtro">Buscar:</label>
+                    <input type="search" id="filtro" placeholder="Digite para filtrar a lista">
+                </div>
+                <a class="botao" href="crud-form.html">Novo registro</a>
+            </div>
+
+            <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+
+            <div class="tabela-wrapper">
+                <table id="tabela">
+                    <thead></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script type="module" src="js/crud/lista.js"></script>
+</body>
+</html>

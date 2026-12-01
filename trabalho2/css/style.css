@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color:black;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header, footer {
+    background-color: pink;
+    color: #333;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.main-nav {
+    background-color: rgb(231, 102, 123);
+
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: black;
+    text-decoration: none;
+    padding:20px;
+    display: flex;
+    transition: background 0.3s;
+}
+
+.main-nav a:hover {
+    background-color:rgb(237, 127, 145);
+}
+
+/* conteudo apresentacao */
+.apresentacao {
+    flex: 1;
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* layout editor */
+.editor-container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 2rem;
+}
+
+@media (min-width: 768px) {
+    .editor-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* forms */
+fieldset {
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+input[type="text"], input[type="number"], input[type="url"],
+input[type="email"], input[type="tel"], input[type="date"],
+input[type="search"], textarea, select {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="color"] {
+    cursor: pointer;
+}
+
+button {
+    background-color:rgb(209, 104, 121);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 0.8rem 1rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: rgb(239, 117, 137);
+}
+
+
+#menu-preview-container {
+    border: 2px dashed #ccc;
+    padding: 2rem;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#preview-list {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#preview-list li {
+    padding: 10px;
+    border-radius: 4px;
+}
+
+main.prova-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px;
+  min-height: calc(100vh - 200px);
+}
+
+/* ===== CRUD (Trabalho 3) ===== */
+.crud-container {
+    flex: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.crud-barra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.crud-barra .campo-busca {
+    flex: 1;
+    min-width: 200px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: rgb(209, 104, 121);
+    color: rgb(255, 255, 255);
+    padding: 0.8rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.botao:hover {
+    background-color: rgb(239, 117, 137);
+}
+
+.botao-secundario {
+    background-color: #888;
+}
+
+.botao-secundario:hover {
+    background-color: #666;
+}
+
+.tabela-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 0.6rem;
+    text-align: left;
+}
+
+th {
+    background-color: pink;
+}
+
+td.acoes {
+    white-space: nowrap;
+}
+
+td.acoes .botao,
+td.acoes button {
+    margin-top: 0;
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+.mensagem {
+    padding: 0.8rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+}
+
+.mensagem:empty {
+    display: none;
+}
+
+.mensagem.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.mensagem.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.mensagem.info {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+.campo-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.campo-checkbox label {
+    margin: 0;
+}
+
+textarea {
+    font-family: inherit;
+}
+
+.form-acoes {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.form-acoes button {
+    margin-top: 1rem;
+}
+
+.form-acoes .botao {
+    margin-top: 1rem;
+}
